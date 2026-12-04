@@ -36,7 +36,7 @@ Every plate follows the same contract, which is what makes them a series rather 
 - **Drafting paper.** A 2D canvas overlay lays a faint orthogonal grid and per-pixel grain over the render in multiply blend; the page background never changes colour.
 - **Deterministic hand.** All jitter — the slight overshoot and wobble that keeps the ink from looking machined — comes from the seeded PRNG, so a plate renders identically on every load.
 - **Survey furniture.** Each subject sits on a plinth in a dashed site grid, with sketched shrubs, ghost context masses at the edges, and faint construction geometry (rays, proportion circles, plumb lines) left on the sheet.
-- **Dependencies.** Five plates load Three.js r128 and OrbitControls from CDN. `colosseum.html` and `hanging-gardens.html` carry the library inline and run fully offline.
+- **Dependencies.** Nine plates load Three.js r128 and OrbitControls from a CDN, so they need a network connection. `colosseum.html` and `hanging-gardens.html` carry the library inline and run fully offline.
 
 ## Viewing
 
@@ -44,7 +44,7 @@ Open any file in `plates/` in a browser. That's it — no server, no build step.
 
 ## Published
 
-All seven plates are also published, with write-ups, in the Showcase on The BlackCat:
+All eleven plates are also published, with write-ups, in the Showcase on The BlackCat:
 
 - [Chichén Itzá — El Castillo](https://theblackcat98.github.io/TheBlackCat/showcase/chichen-itza/)
 - [Christ the Redeemer](https://theblackcat98.github.io/TheBlackCat/showcase/christ-the-redeemer/)
